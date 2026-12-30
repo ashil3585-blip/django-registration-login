@@ -4,8 +4,8 @@ BASE_DIR = Path(__file__).resolve().parent.parent
 
 # For local development only. Change both before deploying.
 SECRET_KEY = "dev-only-change-me"
-DEBUG = True
-ALLOWED_HOSTS = []
+DEBUG = False
+ALLOWED_HOSTS = ['Ashil.pythonanywhere.com']
 
 INSTALLED_APPS = [
     "django.contrib.auth",
@@ -63,3 +63,12 @@ sentry_sdk.init(
     # of transactions for tracing.
     traces_sample_rate=1.0,
 )
+
+
+STATIC_URL = 'static/'
+
+STATICFILES_DIRS = [
+    BASE_DIR / 'static',
+]
+
+STATIC_ROOT = BASE_DIR / 'staticfiles'
