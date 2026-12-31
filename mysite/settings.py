@@ -55,7 +55,7 @@ DEFAULT_AUTO_FIELD = "django.db.models.BigAutoField"
 import sentry_sdk
 
 sentry_sdk.init(
-    dsn="https://01537da9cdd6bed069ca4080ecb49492@o4512689099636736.ingest.us.sentry.io/4512689113268224",
+    dsn="https://01537da9cdd6bed069ca4080ecb49492@o4512689099636736.ingest.sentry.io/4512689113268224",
     # To customize collected data (user info, request bodies, AI inputs/outputs),
     # see https://docs.sentry.io/platforms/python/data-management/data-collected/
     # data_collection={"user_info": False},
